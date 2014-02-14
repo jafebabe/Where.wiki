@@ -4,7 +4,7 @@
 
 **Where** searches social information by geographical location instead of words or pictures. 
 
-In a word, ** Where ** is a platform that make your life easier and more real in the earth.
+In a word, **Where** is a platform that makes your life easier and more real in the earth.
 
 ## Documentation
 ## Contributes

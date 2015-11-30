@@ -5,3 +5,7 @@
 * NodeJs Guide
  
 http://nodeguide.com/
+
+* Code Style 
+
+https://github.com/felixge/node-style-guide

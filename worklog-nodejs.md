@@ -8,6 +8,10 @@ http://nodeguide.com/
 
 http://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js
 
+* Express Guide
+
+http://expressjs.com/en/4x/api.html#req
+
 * Code Style 
 
 https://github.com/felixge/node-style-guide

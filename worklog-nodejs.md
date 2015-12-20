@@ -12,6 +12,8 @@ http://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js
 
 http://expressjs.com/en/4x/api.html#req
 
+http://expressjs.com/en/guide/routing.html
+
 * Code Style 
 
 https://github.com/felixge/node-style-guide

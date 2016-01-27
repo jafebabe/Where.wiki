@@ -6,3 +6,6 @@
 
   `StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
   StrictMode.setThreadPolicy(policy);`
+
+* Android Design
+ http://www.google.com/design/spec/material-design/introduction.html#
